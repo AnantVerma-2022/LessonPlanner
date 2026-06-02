@@ -1,0 +1,27 @@
+# Langchain Dependancies
+langchain
+langchain-core
+langchain-community
+langchain-experimental
+langchain-openai
+langchain-huggingface
+langchain-google-genai
+langchain-groq
+
+# numerical computation and data manipulations
+numpy
+pandas
+
+# Pytorch
+torch
+torchvision
+torchaudio
+
+# Transformers
+transformers
+huggingface-hub
+sentence-transformers
+
+# Misc
+python-dotenv
+streamlit
